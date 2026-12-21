@@ -1,7 +1,24 @@
 # Polydelic — Privacy Policy
 
-Privacy policy for the mobile game **Polydelic**, published with GitHub Pages:
+Privacy policy for the mobile game **Polydelic**, a free game with optional rewarded video ads and optional in-app purchases. Progress is saved only on the device.
+
+## 🔗 Page
 
 https://julioschuambach.github.io/polydelic-privacy/
 
-Contact: julioschuambach.dev@gmail.com
+## 🌍 Supported languages
+
+- 🇺🇸 English
+- 🇧🇷 Português (Brasil)
+- 🇪🇸 Español
+- 🇨🇳 简体中文
+- 🇯🇵 日本語
+- 🇷🇺 Русский
+- 🇩🇪 Deutsch
+- 🇮🇹 Italiano
+- 🇫🇷 Français
+- 🇰🇷 한국어
+
+## ✉️ Contact
+
+julioschuambach.dev@gmail.com
